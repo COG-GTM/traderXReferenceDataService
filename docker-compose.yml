@@ -1,0 +1,16 @@
+version: '3.4'
+
+services:
+  reference-data:
+    restart: always
+    image: reference-data
+    build:
+      context: .
+      dockerfile: Dockerfile
+    working_dir: /reference-data
+    ports:
+      - 18085:18085
+    environment:
+      - REFERENCE_DATA_SERVICE_PORT=18085
+      - REFERENCE_DATA_HOSTNAME=0.0.0.0
+    command: npm run start
