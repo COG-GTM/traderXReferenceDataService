@@ -1,0 +1,21 @@
+version: '3.4'
+
+services:
+  reference-data:
+    restart: always
+    image: reference-data
+    build:
+      context: .
+      dockerfile: Dockerfile
+    working_dir: /reference-data
+    expose:
+      - 18085
+    ports:
+      - 18085:18085
+    command: npm run start
+    networks:
+      - localnet
+
+networks:
+  localnet:
+    driver: bridge
