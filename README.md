@@ -1,2 +1,4 @@
 # traderXReferenceDataService
-Microservice containing the reference data service from the TraderXCognitionDemos repo
+
+Microservice containing the reference data service from the
+TraderXCognitionDemos repo
